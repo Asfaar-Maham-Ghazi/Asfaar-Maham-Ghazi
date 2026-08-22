@@ -1,66 +1,80 @@
-#  👋 Hi, I'm Asfaar Maham Ghazi
+# ⚡ raw_data -> real_impact
 
-### **Data Science Undergraduate | ML Intern | AI & Generative AI Enthusiast**
-
-![](https://img.shields.io/badge/DATA%20SCIENCE-Blue?style=for-the-badge) 
-![](https://img.shields.io/badge/AI%20%26%20ML-Orange?style=for-the-badge) 
-![](https://img.shields.io/badge/GENERATIVE%20AI-Green?style=for-the-badge) 
-![](https://img.shields.io/badge/PYTHON-Yellow?style=for-the-badge)
-
----
-
-### 💭 About Me
-
-Data is more than just numbers on a screen—it’s a story waiting to be decoded. As a 3rd-year Data Science undergraduate at Air University, I divide my time between exploring machine learning models, diving into modern AI applications, and analyzing datasets to surface meaningful insights. 
+```python
+class AsfaarMahamGhazi:
+    def __init__(self):
+        self.role = "Data Science Student @ Air University | ML Intern @ FlyRank"
+        self.stack = ["Python", "SQL", "Scikit-Learn", "FastAPI", "React"]
+        self.focus = ["Generative AI", "Predictive Modeling", "Interactive Web Apps"]
+        
+    def current_mission(self):
+        return "Transforming complex datasets into intelligent, human-centered software."
+```
 
 ---
 
-### 🚀 Featured Projects
+### 🎨 Featured Builds
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 📄 **AI Resume Screener & Feedback** | Built an AI-powered resume analysis app matching resumes against job descriptions to provide ATS scoring and tailored suggestions. | HTML, CSS, JavaScript, React, FastAPI, MongoDB, Ollama |
-| 🎵 **Audio Simulation Player** | Engineered an audio player interface featuring playback control, custom visualizers, and state-machine loop management. | HTML5, CSS3, Vanilla JavaScript |
-| 👑 **Dynamic N-Queen AI Solver** | Interactive full-stack visualizer for the classic N-Queens puzzle with backtracking and state tracking. | Python, Flask, HTML/CSS |
-| 🧠 **Stress Level Prediction** | ML model analyzing digital habit metrics (mobile usage, screen time, sleep quality) to predict stress levels. | Python, Scikit-Learn, Seaborn, Pandas |
-
----
-
-### 🛠️ Technical Skills
-
-| Category | Skills / Tools |
-| :--- | :--- |
-| **Languages** | Python, R, C++, SQL, JavaScript, HTML/CSS |
-| **ML & Data Science** | Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn, Polars |
-| **AI & Generative AI** | LLM Integration, Ollama, Prompt Engineering, AI Agents |
-| **Frameworks & Web** | FastAPI, Flask, React.js, REST APIs, MongoDB |
-| **Tools & Platforms** | Git, GitHub, VS Code, DataCamp, Jupyter Notebooks |
-
----
-
-### 💼 Experience
-
-* **Machine Learning Engineer Intern** — *FlyRank AI*
-  * Working on applied Machine Learning solutions and automated pipeline integrations.
-* **AI & Generative AI Fellow** — *Zeppelin Labs*
-  * Building end-to-end GenAI applications, including resume screeners and study companions.
-* **Data Analyst Intern** — *SINES, NUST*
-  * Executing data manipulation, analysis, and metric extraction tasks using Python and statistical toolkits.
+```
+┌──────────────────────────────────────┐  ┌──────────────────────────────────────┐
+│ 📄 AI Resume Screener & Feedback     │  │ 👑 Dynamic N-Queen AI Solver         │
+├──────────────────────────────────────┤  ├──────────────────────────────────────┤
+│ Parsed PDFs, auto-generated feedback │  │ Visualized backtrack algorithms with │
+│ and calculated ATS alignment scores. │  │ an interactive, state-tracking web   │
+│                                      │  │ interface.                           │
+│ Stack: React, FastAPI, Ollama, Mongo │  │ Stack: Flask, Python, JavaScript     │
+└──────────────────────────────────────┘  └──────────────────────────────────────┘
+┌──────────────────────────────────────┐  ┌──────────────────────────────────────┐
+│ 🎵 Audio Simulation Engine           │  │ 🧠 Digital Habit Stress Predictor    │
+├──────────────────────────────────────┤  ├──────────────────────────────────────┤
+│ State-machine loop manager with a    │  │ Machine learning model analyzing     │
+│ custom visualizer UI.                │  │ screen time and sleep metrics.       │
+│                                      │  │                                      │
+│ Stack: JavaScript, HTML5, CSS3       │  │ Stack: Scikit-Learn, Pandas, Seaborn │
+└──────────────────────────────────────┘  └──────────────────────────────────────┘
+```
 
 ---
 
-### 📜 Certifications & Achievements
+### 🧰 Toolkit & Ecosystem
 
-* **DataCamp**: Large Language Models (LLMs) Concepts, Introduction to AI Agents, Introduction to Polars, Python
-* **Anthropic**: AI Frameworks & Foundations
-* **Nestlé**: NESTGEN E-Learning Festival 2026 Masterclasses
+> **Core Languages**
+`Python` • `R` • `SQL` • `C++` • `JavaScript`
+
+> **Data & Machine Learning**
+`Pandas` • `NumPy` • `Scikit-Learn` • `Polars` • `Seaborn` • `Matplotlib`
+
+> **AI & Modern Stack**
+`LLMs` • `Ollama` • `FastAPI` • `Flask` • `React.js` • `MongoDB` • `Git`
 
 ---
 
-### 🌐 Connect With Me
+### 📈 Career Milestones
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/asfaar-maham-ghazi-072221372/) 
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:a.mahamghazi13@gmail.com) 
+* 🟢 **FlyRank AI** — *Machine Learning Engineer Intern*  
+  * Engineering production-ready ML solutions and predictive pipelines.
+* 🟣 **Zeppelin Labs** — *AI & Generative AI Fellow*  
+  * Shipped end-to-end GenAI prototypes, LLM agents, and smart tools.
+* 🔵 **SINES, NUST** — *Data Analyst Intern*  
+  * Extracted actionable stats and structured exploratory analytical workflows.
+
+---
+
+### 🏆 Credentials & Continuous Learning
+
+```
+[Datacamp] ---> Large Language Models (LLMs) Concepts
+[Datacamp] ---> Introduction to AI Agents & Polars
+[Anthropic] --> AI Frameworks & Foundations
+[Nestlé] ----> NESTGEN E-Learning Festival Masterclasses
+```
+
+---
+
+### 🤝 Let's Connect & Collaborate
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Asfaar%20Maham-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/asfaar-maham-ghazi-072221372/)
+[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-D14836?style=for-the-badge&logo=gmail)](mailto:a.mahamghazi13@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/)
 
-> *"Turning Data into Decisions | Building Intelligence with Impact"*
+> *"Data is just noise until you engineer the narrative."*
