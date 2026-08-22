@@ -1,80 +1,109 @@
-# ⚡ raw_data -> real_impact
+# <p align="center">👋 Hi, I'm Asfaar Maham Ghazi</p>
 
-```python
-class AsfaarMahamGhazi:
-    def __init__(self):
-        self.role = "Data Science Student @ Air University | ML Intern @ FlyRank"
-        self.stack = ["Python", "SQL", "Scikit-Learn", "FastAPI", "React"]
-        self.focus = ["Generative AI", "Predictive Modeling", "Interactive Web Apps"]
-        
-    def current_mission(self):
-        return "Transforming complex datasets into intelligent, human-centered software."
-```
+<p align="center">
+  <b>Data Science Undergraduate @ Air University</b> • <b>Machine Learning Engineer & GenAI Innovator</b>
+</p>
 
----
-
-### 🎨 Featured Builds
-
-```
-┌──────────────────────────────────────┐  ┌──────────────────────────────────────┐
-│ 📄 AI Resume Screener & Feedback     │  │ 👑 Dynamic N-Queen AI Solver         │
-├──────────────────────────────────────┤  ├──────────────────────────────────────┤
-│ Parsed PDFs, auto-generated feedback │  │ Visualized backtrack algorithms with │
-│ and calculated ATS alignment scores. │  │ an interactive, state-tracking web   │
-│                                      │  │ interface.                           │
-│ Stack: React, FastAPI, Ollama, Mongo │  │ Stack: Flask, Python, JavaScript     │
-└──────────────────────────────────────┘  └──────────────────────────────────────┘
-┌──────────────────────────────────────┐  ┌──────────────────────────────────────┐
-│ 🎵 Audio Simulation Engine           │  │ 🧠 Digital Habit Stress Predictor    │
-├──────────────────────────────────────┤  ├──────────────────────────────────────┤
-│ State-machine loop manager with a    │  │ Machine learning model analyzing     │
-│ custom visualizer UI.                │  │ screen time and sleep metrics.       │
-│                                      │  │                                      │
-│ Stack: JavaScript, HTML5, CSS3       │  │ Stack: Scikit-Learn, Pandas, Seaborn │
-└──────────────────────────────────────┘  └──────────────────────────────────────┘
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/DATA%20SCIENCE-Undergraduate-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI%20%26%20ML-Innovator-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/GENAI-Fellow-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/MLSA-Management%20Lead-green?style=flat-square" />
+</p>
 
 ---
 
-### 🧰 Toolkit & Ecosystem
+### 💭 About Me
 
-> **Core Languages**
-`Python` • `R` • `SQL` • `C++` • `JavaScript`
+I am a **3rd-year Data Science Undergraduate at Air University** passionate about bridging the gap between high-level machine learning models and interactive, real-world software. My work focuses on **Generative AI applications, predictive analytics, and scalable data pipelines**.
 
-> **Data & Machine Learning**
-`Pandas` • `NumPy` • `Scikit-Learn` • `Polars` • `Seaborn` • `Matplotlib`
-
-> **AI & Modern Stack**
-`LLMs` • `Ollama` • `FastAPI` • `Flask` • `React.js` • `MongoDB` • `Git`
+When I'm not training models or debugging code, I lead community initiatives as a **Management Team Member for Microsoft Learn Student Ambassadors (MLSA)**.
 
 ---
 
-### 📈 Career Milestones
+### 🏆 Key Achievements
 
-* 🟢 **FlyRank AI** — *Machine Learning Engineer Intern*  
-  * Engineering production-ready ML solutions and predictive pipelines.
-* 🟣 **Zeppelin Labs** — *AI & Generative AI Fellow*  
-  * Shipped end-to-end GenAI prototypes, LLM agents, and smart tools.
-* 🔵 **SINES, NUST** — *Data Analyst Intern*  
-  * Extracted actionable stats and structured exploratory analytical workflows.
-
----
-
-### 🏆 Credentials & Continuous Learning
-
-```
-[Datacamp] ---> Large Language Models (LLMs) Concepts
-[Datacamp] ---> Introduction to AI Agents & Polars
-[Anthropic] --> AI Frameworks & Foundations
-[Nestlé] ----> NESTGEN E-Learning Festival Masterclasses
-```
+<p align="left">
+  <img src="https://img.shields.io/badge/AIR%20UNIVERSITY-Data%20Science%20UG-003366?style=flat-square" />
+  <img src="https://img.shields.io/badge/FLYRANK%20AI-ML%20Intern-008080?style=flat-square" />
+  <img src="https://img.shields.io/badge/ZEPPELIN%20LABS-GenAI%20Fellow-FF4500?style=flat-square" />
+  <img src="https://img.shields.io/badge/SINES%20NUST-Data%20Analyst-4B0082?style=flat-square" />
+</p>
 
 ---
 
-### 🤝 Let's Connect & Collaborate
+### 🚀 Featured Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Asfaar%20Maham-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/asfaar-maham-ghazi-072221372/)
-[![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-D14836?style=for-the-badge&logo=gmail)](mailto:a.mahamghazi13@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/)
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📄 AI Resume Screener & Feedback</h4>
+      <p>Automated CV/Resume parser using local LLMs (Ollama). Calculates ATS match scores, highlights skill gaps, and suggests real-time improvements.</p>
+      <p><b>Tools:</b> <code>React</code>, <code>FastAPI</code>, <code>Ollama</code>, <code>MongoDB</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>👑 Dynamic N-Queen AI Solver</h4>
+      <p>Interactive full-stack web app visualizing backtracking algorithm decisions in real-time with step-by-step state manipulation.</p>
+      <p><b>Tools:</b> <code>Python</code>, <code>Flask</code>, <code>JavaScript</code>, <code>CSS3</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧠 Digital Stress Predictor</h4>
+      <p>Supervised ML model predicting individual stress levels by processing mobile screen time, usage patterns, and sleep metrics.</p>
+      <p><b>Tools:</b> <code>Scikit-Learn</code>, <code>Pandas</code>, <code>Seaborn</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎵 Audio Simulation Engine</h4>
+      <p>State-machine driven audio engine with fluid playlist handling, dynamic frequency visualizer UI, and custom control workflows.</p>
+      <p><b>Tools:</b> <code>HTML5</code>, <code>CSS3</code>, <code>JavaScript (ES6+)</code></p>
+    </td>
+  </tr>
+</table>
 
-> *"Data is just noise until you engineer the narrative."*
+---
+
+### 🛠️ Technical Skills (Structured)
+
+| Category | Skills |
+| :--- | :--- |
+| 💻 **Programming** | `Python` • `SQL` • `JavaScript` • `C++` • `R` |
+| 🤖 **AI & Generative AI** | `LLM Integration` • `Ollama` • `Prompt Engineering` • `Multi-Agent Systems` |
+| 📊 **Data Science & ML** | `Pandas` • `NumPy` • `Polars` • `Scikit-Learn` • `Seaborn` • `Matplotlib` |
+| 🌐 **Web & APIs** | `FastAPI` • `Flask` • `React.js` • `REST APIs` • `MongoDB` • `HTML5/CSS3` |
+
+---
+
+### 📊 Experience & Fellowships
+
+* **Machine Learning Engineer Intern** — *FlyRank AI*  
+  * Built production-ready ML logic and predictive modeling pipelines.
+* **AI & Generative AI Fellow** — *Zeppelin Labs*  
+  * Engineered end-to-end GenAI tools, LLM workflows, and full-stack AI components.
+* **Data Analyst Intern** — *SINES, NUST*  
+  * Performed exploratory data analysis, statistical modeling, and insights reporting.
+* **Management Team Member** — *Microsoft Learn Student Ambassadors (MLSA)*  
+  * Organized technical events and led peer-to-peer developer workshops.
+
+---
+
+### 📜 Certifications & Learning
+
+* **DataCamp** — Large Language Models (LLMs) Concepts & AI Agents
+* **DataCamp** — Introduction to Polars & Data Cleaning
+* **Anthropic** — AI Frameworks & Foundations
+* **Nestlé** — NESTGEN E-Learning Festival 2026 Masterclasses
+
+---
+
+### 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/asfaar-maham-ghazi-072221372/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:a.mahamghazi13@gmail.com"><img src="https://img.shields.io/badge/GMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  🚀 <i>Turning Data into Intelligence | Building AI with Purpose</i>
+</p>
