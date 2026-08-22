@@ -1,11 +1,11 @@
-#  👋 Hi, I'm Asfaar Maham Ghazi
+                                                                     #  👋 Hi, I'm Asfaar Maham Ghazi
 
-### **Data Science Undergraduate | ML Intern | AI & Generative AI Enthusiast**
+                                               ### **Data Science Undergraduate | ML Intern | AI & Generative AI Enthusiast**
 
-![](https://img.shields.io/badge/DATA%20SCIENCE-Blue?style=for-the-badge) 
-![](https://img.shields.io/badge/AI%20%26%20ML-Orange?style=for-the-badge) 
-![](https://img.shields.io/badge/GENERATIVE%20AI-Green?style=for-the-badge) 
-![](https://img.shields.io/badge/PYTHON-Yellow?style=for-the-badge)
+                                                ![](https://img.shields.io/badge/DATA%20SCIENCE-Blue?style=for-the-badge) 
+                                                ![](https://img.shields.io/badge/AI%20%26%20ML-Orange?style=for-the-badge) 
+                                                ![](https://img.shields.io/badge/GENERATIVE%20AI-Green?style=for-the-badge) 
+                                                ![](https://img.shields.io/badge/PYTHON-Yellow?style=for-the-badge)
 
 ---
 
